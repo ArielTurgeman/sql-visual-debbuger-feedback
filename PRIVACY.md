@@ -1,12 +1,14 @@
 # SQL Visual Debugger
 ## Privacy Policy
 
-**Version:** 1.0  
-**Effective Date:** August 25, 2026
+**Version:** 1.1  
+**Effective Date:** December 2, 2026
 
 This Privacy Policy explains how SQL Visual Debugger processes information when you install or use the SQL Visual Debugger extension for Visual Studio Code.
 
-This Policy applies to SQL Visual Debugger itself. Third-party services, including Lemon Squeezy, Microsoft/Visual Studio Marketplace, GitHub, database providers, and other services you choose to use are governed by their own privacy policies.
+**What changed in version 1.1:** Starting with SQL Visual Debugger 3.1.0, Premium purchases and license activation and validation are handled by Polar. Licenses bought earlier through Lemon Squeezy keep working. Section 1 now lists the technical information included in usage telemetry.
+
+This Policy applies to SQL Visual Debugger itself. Third-party services, including Polar, Lemon Squeezy, Microsoft/Visual Studio Marketplace, GitHub, database providers, and other services you choose to use are governed by their own privacy policies.
 
 ## 1. Optional Limited Usage Telemetry
 
@@ -17,6 +19,15 @@ SQL Visual Debugger uses **PostHog** as a third-party analytics provider to proc
 The telemetry is designed to collect high-level product-usage information rather than the contents of a user's SQL queries, databases, files, or credentials.
 
 Usage telemetry may include high-level product-usage and interaction information used to understand feature adoption, improve the product, and prioritize development.
+
+This may include, for example:
+
+- which features are used, such as running the demo, connecting a database type, or importing a file;
+- whether a query could be debugged, and a general reason when it could not;
+- whether a license activation succeeded or failed, and a general reason for a failure;
+- the general type of a file that failed to import, such as CSV or Excel;
+- the operating system and processor type (for example, Windows on x64); and
+- whether Visual Studio Code runs in a general remote environment type, such as WSL, SSH, a dev container, or Codespaces.
 
 SQL Visual Debugger does **not intentionally include** the following in usage telemetry sent for product analytics:
 
@@ -104,15 +115,20 @@ Information transmitted for this purpose may include:
 - the Premium license key;
 - license activation or validation information;
 - activation status; and
-- limited technical instance information required by the licensing system to manage permitted device activations.
+- limited technical instance information required by the licensing system to manage permitted device activations, such as a device name that includes the Visual Studio Code machine identifier of that installation.
 
 This information is processed only as reasonably necessary to activate, validate, protect, administer, and enforce the permitted use of the Premium license.
 
 License activation and validation information is necessary to activate and validate Premium functionality. If the required licensing communication or information is unavailable, Premium activation or validation may not be possible.
 
-Premium purchases and licensing infrastructure may be provided through Lemon Squeezy.
+Starting with SQL Visual Debugger 3.1.0, Premium license activation and validation are provided through **Polar**. License keys originally issued through Lemon Squeezy have been copied to Polar so they keep working. During a transition period, a license key that Polar does not recognize may also be checked with **Lemon Squeezy**. Earlier versions of SQL Visual Debugger use Lemon Squeezy.
 
-Information processed directly by Lemon Squeezy is governed by Lemon Squeezy's own privacy practices:
+When a license is removed from a device, SQL Visual Debugger asks the licensing service to free that device activation.
+
+Information processed directly by Polar or Lemon Squeezy is governed by their own privacy practices:
+
+**Polar Privacy Policy:**  
+https://polar.sh/legal/privacy-policy
 
 **Lemon Squeezy Privacy Policy:**  
 https://www.lemonsqueezy.com/privacy
@@ -121,20 +137,20 @@ https://www.lemonsqueezy.com/privacy
 
 SQL Visual Debugger does not directly process or store payment card information.
 
-Premium purchases are processed through Lemon Squeezy as Merchant of Record.
+Starting with SQL Visual Debugger 3.1.0, Premium purchases are processed through Polar as Merchant of Record. Purchases started from earlier versions are processed through Lemon Squeezy as Merchant of Record.
 
-During checkout, Lemon Squeezy may collect information such as a purchaser's name, email address, billing information, payment information, tax information, and transaction details in accordance with its own policies.
+During checkout, Polar or Lemon Squeezy (as applicable) may collect information such as a purchaser's name, email address, billing information, payment information, tax information, and transaction details in accordance with its own policies.
 
 When a user proceeds to Premium checkout through SQL Visual Debugger, the checkout may also include limited metadata recording that the user completed the required End User License Agreement & Terms of Use acceptance step before checkout. This may include:
 
 - a value indicating that the End User License Agreement & Terms of Use were accepted; and
 - the version of those Terms presented at that time.
 
-For example, the checkout may contain metadata equivalent to `terms_accepted=true` and `terms_version=1.0`.
+For example, the checkout may contain metadata equivalent to `terms_accepted=true` and `terms_version=1.1`.
 
 This metadata is used only to document the applicable purchase and licensing flow. SQL Visual Debugger does not intentionally add IP addresses, device fingerprints, precise location, or unrelated personal information to the checkout for the purpose of recording Terms acceptance.
 
-For license administration, customer support, fraud prevention, documenting the purchase flow, or resolving a purchase-related issue, Ariel Turgeman may have access through Lemon Squeezy to limited order or licensing information associated with a purchase, such as customer name, email address, order details, license details, transaction status, and the limited Terms-acceptance metadata described above.
+For license administration, customer support, fraud prevention, documenting the purchase flow, or resolving a purchase-related issue, Ariel Turgeman may have access through Polar or Lemon Squeezy to limited order or licensing information associated with a purchase, such as customer name, email address, order details, license details, transaction status, and the limited Terms-acceptance metadata described above.
 
 Such information will be used only for legitimate product, licensing, support, security, fraud-prevention, transaction-record, or legal purposes.
 
@@ -209,7 +225,7 @@ SQL Visual Debugger seeks to retain information under its control only for as lo
 
 Limited usage telemetry may be retained for a reasonable period for product analysis, improvement, troubleshooting, security, and development planning, subject to the practices of the telemetry infrastructure used.
 
-Because order and licensing information may be maintained through Lemon Squeezy, retention of information within Lemon Squeezy is also subject to Lemon Squeezy's policies and legal obligations.
+Because order and licensing information may be maintained through Polar or Lemon Squeezy, retention of information within those services is also subject to their policies and legal obligations.
 
 Purchase and Terms-acceptance records may be retained for as long as reasonably necessary for licensing administration, transaction records, dispute resolution, fraud prevention, enforcement of agreements, and legal obligations.
 
@@ -221,7 +237,8 @@ Depending on how you use SQL Visual Debugger, third-party services may be involv
 
 These may include:
 
-- **Lemon Squeezy** for Premium purchases, license activation, and license validation;
+- **Polar** for Premium purchases, license activation, and license validation starting with SQL Visual Debugger 3.1.0;
+- **Lemon Squeezy** for Premium purchases, license activation, and license validation in earlier versions, and for checking older license keys during a transition period;
 - **PostHog** for the optional limited usage telemetry described in Section 1 when telemetry is enabled;
 - **GitHub / GitHub Pages** for hosting Terms and privacy notices, feedback or issue reporting, and update checks;
 - **Microsoft and Visual Studio Marketplace** for distribution of the extension and Visual Studio Code platform functionality;
@@ -262,7 +279,7 @@ Requests concerning information under the control of SQL Visual Debugger may be 
 
 Where applicable, users may also withdraw consent or disable optional usage telemetry through the controls described in Section 1. Disabling telemetry does not affect the lawfulness of processing that occurred before the setting was changed where applicable law provides otherwise.
 
-For information collected directly by Lemon Squeezy, Microsoft, GitHub, a database provider, or another third-party service, requests may need to be directed to that provider in accordance with its privacy policy.
+For information collected directly by Polar, Lemon Squeezy, Microsoft, GitHub, a database provider, or another third-party service, requests may need to be directed to that provider in accordance with its privacy policy.
 
 ## 16. Children's Privacy
 
@@ -295,6 +312,12 @@ https://marketplace.visualstudio.com/items?itemName=arieldev.sql-visual-debugger
 
 **SQL Visual Debugger End User License Agreement & Terms of Use**  
 https://github.com/ArielTurgeman/sql-visual-debbuger-feedback/blob/main/TERMS.md
+
+**Polar Privacy Policy**  
+https://polar.sh/legal/privacy-policy
+
+**Polar Checkout Buyer Terms**  
+https://polar.sh/legal/checkout-buyer-terms
 
 **Lemon Squeezy Privacy Policy**  
 https://www.lemonsqueezy.com/privacy
